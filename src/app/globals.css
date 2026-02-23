@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --color-background: #F9FAFB;
+  --color-foreground: #111827;
+  --color-dark: #0F172A;
+  --color-accent: #EA580C;
+  /* Construction Orange */
+  --color-accent-hover: #C2410C;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased bg-background text-foreground;
+  }
+}
+
+/* Hide Next.js development indicator "N" */
+nextjs-portal {
+  display: none !important;
+}
