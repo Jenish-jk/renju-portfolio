@@ -1,9 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { PenTool, Box, Presentation, ClipboardCheck, HardHat, ShieldCheck } from "lucide-react";
+import { PenTool, Box, Presentation, ClipboardCheck, HardHat, ShieldCheck, Ruler, ShoppingCart, FileText, Pickaxe, ShieldAlert } from "lucide-react";
 
 const skills = [
+    { name: "Site Safety Operations", icon: ShieldAlert, highlight: true },
+    { name: "Statutory Documentation", icon: FileText, highlight: true },
+    { name: "Purchase & Procurement", icon: ShoppingCart, highlight: true },
+    { name: "Quantity Surveying", icon: Ruler },
+    { name: "Bar Bending Schedule (BBS)", icon: Pickaxe },
     { name: "AutoCAD", icon: PenTool },
     { name: "SketchUp", icon: Box },
     { name: "MS Office", icon: Presentation },
@@ -43,12 +48,12 @@ export default function Skills() {
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1, duration: 0.5 }}
                             whileHover={{ scale: 1.05 }}
-                            className="group relative bg-white/40 backdrop-blur-md rounded-2xl p-6 md:p-8 flex flex-col items-center justify-center gap-4 border border-dark/5 hover:border-accent shadow-sm hover:shadow-[0_8px_30px_rgba(37,99,235,0.12)] transition-all duration-300"
+                            className={`group relative bg-white/40 backdrop-blur-md rounded-2xl p-6 md:p-8 flex flex-col items-center justify-center gap-4 border ${skill.highlight ? 'border-accent/40 shadow-md ring-1 ring-accent/20' : 'border-dark/5 shadow-sm'} hover:border-accent hover:shadow-[0_8px_30px_rgba(37,99,235,0.12)] transition-all duration-300`}
                         >
                             {/* Border glow on hover */}
                             <div className="absolute inset-x-0 bottom-0 h-[2px] bg-accent scale-x-0 group-hover:scale-x-100 transition-transform duration-300 transform origin-left rounded-b-2xl" />
 
-                            <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center text-accent mb-2 group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+                            <div className={`w-14 h-14 rounded-full flex items-center justify-center mb-2 transition-colors duration-300 ${skill.highlight ? 'bg-accent/20 text-accent group-hover:bg-accent group-hover:text-white' : 'bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white'}`}>
                                 <skill.icon size={28} />
                             </div>
                             <h3 className="text-lg font-semibold text-dark text-center">

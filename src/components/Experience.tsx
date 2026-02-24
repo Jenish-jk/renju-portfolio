@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { Briefcase } from "lucide-react";
 
 const responsibilities = [
+    "Currently working on Bay Heaven Villa project at House of Hiranandani (Structural & Finishing side)",
+    "Successfully completed Navind projects: two 21-floor towers (Structural side)",
     "Supervised daily site operations",
     "Ensured structural compliance and quality standards",
     "Coordinated with contractors and site teams",
